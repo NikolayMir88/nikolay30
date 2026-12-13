@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=1024">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Николай — 30 лет | Приглашение на юбилей</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -439,19 +439,59 @@
             border-top: 1px solid rgba(212, 175, 55, 0.15);
         }
 
-        @media (max-width: 600px) {
-            .countdown {
-                grid-template-columns: repeat(2, 1fr);
+                @media (max-width: 768px) {
+            .slide {
+                padding: 48px 16px;
             }
             .hero-date-box {
                 flex-direction: column;
+                gap: 6px;
+                padding: 14px 20px;
+                font-size: 0.9rem;
+                width: 100%;
+                max-width: 340px;
+            }
+            .hero-date-box div:nth-child(2) {
+                display: none;
+            }
+            .invitation-text {
+                padding: 20px 18px;
+                margin-bottom: 32px;
+                font-size: 0.98rem;
+            }
+            .countdown {
+                grid-template-columns: repeat(4, 1fr);
                 gap: 8px;
-                padding: 16px 24px;
+            }
+            .time-box {
+                padding: 16px 4px;
+            }
+            .time-val {
+                font-size: 2rem;
+            }
+            .time-label {
+                font-size: 0.65rem;
+                letter-spacing: 0.08em;
+            }
+            .details-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+            .detail-card {
+                padding: 28px 18px;
             }
             .timeline {
-                padding: 28px 20px 28px 32px;
+                padding: 24px 18px 24px 28px;
+            }
+            .rsvp-form {
+                padding: 24px 18px;
+            }
+            .btn-gold {
+                width: 100%;
+                padding: 16px 20px;
             }
         }
+
     </style>
 </head>
 <body>
